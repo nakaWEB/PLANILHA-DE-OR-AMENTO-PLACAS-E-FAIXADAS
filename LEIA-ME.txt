@@ -1,0 +1,8 @@
+AS INFORMÁTICA | ORÇAMENTOS
+Extraia o ZIP inteiro em uma nova pasta. Abra index.html e clique em Gerenciar produtos ou abra Gerenciar.html diretamente.
+
+Para mudar um preço ou nome, procure o produto e confira as categorias e o ID. Para cadastrar, use + Cadastrar produto e selecione as categorias. Clique em Salvar arquivo e selecione produtos.js na mesma pasta do index.html. Se o navegador fizer download, copie o arquivo para essa pasta com o nome produtos.js, substituindo o anterior. Guarde backup antes de substituir.
+
+Recarregue as tabelas após salvar os orçamentos em andamento. Orçamentos antigos não são recalculados automaticamente. Se usar um site, publique o projeto completo na primeira vez e depois atualize apenas produtos.js. Cópias em pastas ou computadores diferentes não sincronizam sozinhas.
+
+Os 8 módulos do menu mantêm seus próprios cálculos e grupos. O arquivo produtos.js concentra produtos e grupos. Os códigos 2494, 9697, 3297, 91765, 5682, 91765g, 1122 e 2523 possuem variantes com usos, IDs ou preços distintos. Confira a tabela antes de editar. A tela permite alterar nome e preço. Fórmulas especiais, componentes e vínculos de produtos existentes ficam em produtos.js. Não altere as chaves internas pois elas identificam os itens nos grupos. Os arquivos TXT da pasta seila são históricos e não alimentam o cadastro.

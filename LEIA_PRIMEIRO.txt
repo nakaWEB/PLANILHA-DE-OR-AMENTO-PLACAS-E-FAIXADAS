@@ -1,0 +1,27 @@
+AS INFORMÁTICA | ORÇAMENTOS V4
+Extraia o ZIP inteiro em uma nova pasta. Abra index.html pelo Chrome ou Edge no computador. A versão anterior fica separada. Não abra diretamente de dentro do ZIP.
+Os textos LEIA-ME.txt e REVISAO.txt foram mantidos como registros das versões anteriores. Este guia trata da versão atual.
+
+ABERTURA E ARQUIVOS
+Ao entrar em uma das 8 tabelas, informe nome do cliente, telefone, serviço e funcionário. A data é preenchida com o dia de abertura. Escolha uma pasta e dê permissão de gravação. Também é possível escolher a pasta e abrir um Excel com dados já preenchidos. Complete o que faltar.
+O salvamento automático ocorre cerca de 1,2 segundo depois da última alteração. Aguarde o sinal de confirmação no topo. O rascunho AUTO_ é atualizado na pasta escolhida. Ctrl+S cria ou atualiza o ORC_ da sessão nessa mesma pasta. Cada abertura recebe um identificador novo. Se aparecer erro de gravação, clique no aviso e selecione a pasta novamente. No computador da loja, faça primeiro um orçamento de teste e confirme que os dois arquivos aparecem.
+Para recuperar, selecione a mesma tabela, escolha uma pasta e clique em Abrir Excel ou rascunho. O sistema recalcula com o catálogo em uso. No Excel das versões 3 e 4, os dados de recuperação ficam na aba oculta DadosAS. Faça alterações no sistema, pois mudanças na aba visível não são lidas ao recuperar. Use o PDF para enviar ao cliente. O XLSX de edição contém dados internos. O XLSX de impressão e o PDF são downloads separados.
+Se o seletor de pasta estiver indisponível em seu navegador, use Chrome ou Edge para computador. Em uma instalação hospedada, use HTTPS ou localhost. As bibliotecas de gravação e PDF estão incluídas no projeto.
+
+PAGAMENTO
+configuracao.js é o ponto central dos padrões. Imposto de 14,5% somado ao subtotal dos itens com quantidade positiva. Desconto sobre o valor com imposto, inicialmente zero. Para a venda a prazo, 5% uma vez sobre o valor à vista. Entrada de 30% arredondada em centavos. O saldo é a diferença exata para o total. Em Total Geral, ajuste o desconto e a quantidade de parcelas do saldo. O padrão de 3 parcelas segue a opção antiga. Os centavos excedentes são distribuídos nas últimas parcelas.
+Os códigos 10509, 87356 e 17175 permanecem para revisão manual. Não envie orçamento com alerta de fórmula sem revisar os valores. Arquivos antigos mantidos.
+
+MODELOS
+Abra Menu > Modelos de serviço. Os exemplos partem de materiais do catálogo, com medidas editáveis. Não são listas completas de insumos. Para criar uma composição real, preencha materiais, medidas, mão de obra e quantidades na tabela, abra Modelos de serviço, dê um nome e escolha Guardar modelo. Um modelo salva a seleção atual, sem os dados pessoais. Modelos personalizados ficam neste navegador e nesta tabela. Limpar os dados do navegador pode apagá-los. Aplicar um modelo substitui os itens depois de confirmação e usa os preços atuais.
+
+PDF E SIMULAÇÕES
+Abra Menu > Gerar PDF. Preencha a descrição da proposta. Contato e CPF/CNPJ são opcionais. Selecione ou arraste imagens JPG, PNG ou WebP. Confira as miniaturas, ajuste a ordem pelas setas e use × para remover uma imagem. A janela informa o formato e o número de páginas. Clique em Gerar e baixar PDF.
+Sem imagens, a área útil mede 210 × 180,4 mm. Com imagens, a folha é A4, com até duas simulações por página. As demais seguem no mesmo PDF. Imagens passam por redução proporcional até 2.200 pixels no lado maior para controlar o tamanho do arquivo. Os anexos são mantidos no rascunho e no Excel de edição. Para imprimir sem simulação, remova as miniaturas antes de gerar.
+Como na versão anterior, o PDF apresenta um serviço completo, com os materiais agrupados. A validade de 20 dias e o prazo de 20 dias úteis seguem o modelo recebido. Confira antes de enviar.
+
+ATUALIZAÇÃO A PARTIR DA V3
+Se já personalizou o catálogo, acessos ou configurações da V3, feche as planilhas e guarde uma cópia de segurança. Para atualizar somente o PDF, copie os três arquivos fluxo.js, fluxo.css e PDF/teste36b.js para os caminhos correspondentes na pasta V3. Recarregue a página com Ctrl+F5.
+
+ACESSO A PRODUTOS
+O ícone de caixa no canto superior direito da tela inicial abre o login. A conta principal pode usar Administrar acessos para preencher as três vagas, alterar senhas ou remover usuários adicionais. Clique em Baixar usuarios.js e substitua o arquivo da pasta do sistema. Faça backup antes de substituir. Senhas novas precisam de pelo menos 12 caracteres. A senha não fica gravada em texto simples no pacote. O login protege o editor local. Quem tiver permissão de escrita na pasta ainda poderá editar produtos.js ou substituir arquivos diretamente. Restrinja a pasta de instalação aos responsáveis e use uma pasta separada para orçamentos.

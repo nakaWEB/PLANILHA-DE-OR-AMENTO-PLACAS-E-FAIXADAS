@@ -1,0 +1,51 @@
+AS INFORMÁTICA | REVISÃO DAS PLANILHAS DE ORÇAMENTO
+16/12/2026
+
+COMO USAR
+Extraia em pasta nova e abra index.html. Mantenha o original como cópia.
+O Menu abre o painel. Feche pelo botão, por Esc ou com um clique fora.
+Ctrl+S salva, Ctrl+O abre o arquivo e Ctrl+P gera o Excel para impressão.
+O arquivo para reabrir é o de Salvar. O Excel de impressão tem outra estrutura.
+Salve antes de sair. Não conte com salvamento automático periódico.
+A escolha de pasta depende do navegador. Se cancelar a escolha, não há gravação nessa pasta.
+Use um nome de cliente e serviço que distinga cada orçamento para não sobrescrever outro.
+Os recursos externos de Excel, PDF e ícones dependem da internet.
+
+MANUTENÇÃO
+produtos.js mantém o cadastro central sem alterações. Gerenciar.html continua disponível.
+funcoes.js reúne as telas, a navegação, filtros, cálculos, clonagem, importação e eventos.
+excel.js concentra a geração dos arquivos de edição e de impressão.
+menu-planilhas.css controla o painel e o espaço usado pelas tabelas.
+Os 8 scripts em 2-BANCO DE PRODUTOS mantêm as configurações de cada tabela.
+PDF/teste36b.js não substitui mais as funções de Excel.
+As 411 declarações de funções de primeiro nível dos oito scripts originais incluíam repetições e versões sobrescritas. A versão atual tem 39 declarações de primeiro nível em funcoes.js e excel.js. Esta contagem não inclui as funções próprias do PDF, os eventos anônimos ou páginas antigas.
+Removidas das telas ativas as inicializações redundantes, funções de login e biblioteca sem uso, múltiplas tentativas de salvar com o mesmo atalho e a tentativa de executar CSS como JavaScript. O fluxo de salvamento manual faz uma cópia local e solicita um arquivo em pasta ou download. Não foi ativado o temporizador de salvamento que o erro de inicialização impedia de rodar.
+
+RESULTADOS EM CHROMIUM
+Oito telas do menu principal testadas. Linhas de catálogo e linhas carregadas coincidiram.
+Atendimento 295 | Lona rápida 38 | Adesivo 44 | Placa ACM 267
+Aço galvanizado 71 | Placa lona 190 | Placas e fachada 475 | Toldo 90
+Total de 1.470 ocorrências, incluindo produtos presentes em várias tabelas.
+Em todas as oito foram conferidos abertura, navegação, painel, Esc, clique fora, busca, clonagem, cálculo com quantidade e área, dados do cliente, marcação do pagamento, totais, um disparo do Ctrl+S e geração de dois arquivos XLSX legíveis. Na reimportação foi conferida a quantidade de um item por tabela e o nome do cliente.
+Na tela de 1.280 px a tabela de Total Geral mediu 1.254 px.
+Lona rápida, código 55033, duas unidades a R$ 30,00. À vista R$ 68,40. A prazo R$ 71,82. Entrada e saldo à vista de R$ 20,52 e R$ 47,88.
+Atendimento, dois conjuntos do cartão de visita composto, subtotal R$ 278,00.
+PDF gerado em Atendimento, Lona rápida e Adesivo. A descrição foi recuperada pelo Excel.
+Os testes carregaram bibliotecas equivalentes localmente e capturaram os arquivos em memória. Não validaram a pasta do Windows, a impressora física, cada fórmula individual, todos os orçamentos antigos ou o acabamento visual de cada PDF.
+
+DECISÕES PARA APROVAÇÃO
+1. Atendimento usa 14% no Orçamento, PDF e Excel de edição e 15% no Total Geral e impressão. Exemplo com R$ 7,60 de subtotal dá R$ 8,66 e R$ 8,74. Escolher uma taxa. As outras telas mantêm 14% em lona rápida e adesivo, 13% em toldo e 15% nas demais.
+2. Todas as telas de Total Geral seguem lona, com acréscimo de 5% a prazo, entrada de 30% e saldo de 70%. O arquivo de edição mantém entrada de 25% a prazo. ACM, aço galvanizado e toldo ainda usam o parcelamento anterior na impressão, com acréscimo aplicado duas vezes no cálculo da parcela. Confirmar se os arquivos também devem seguir 30/70.
+3. Código 10509, Perfil Puxador, em Atendimento e Placas e fachada. Falta uma multiplicação. Sugestão C × Q × preço. Códigos 87356 e 17175 em Placa ACM contêm vírgulas indevidas. Proposta usar comprimento × altura × quantidade do código 6434 × preço. O cadastro não foi alterado. O valor de uma fórmula inválida permanece zerado. Não envie o orçamento enquanto houver alerta.
+4. Há itens calculados com medidas de outros produtos sem quantidade própria. O resumo por categoria pode somá-los enquanto a relação de venda lista somente quantidades positivas. Decidir quais itens são auxiliares ou cobrados. Há aviso quando os dois totais divergem. Revisar também o cadastro 1457b, com campos idx3D e formuta fora do padrão.
+5. Antes de excluir, confirmar se ainda usa a antiga 3-planilha fachada.html, TESTES.html, a pasta seila, database.js e 4-FUNÇOES JS/sanvamento geral.js. Estão preservados fora do fluxo das oito tabelas. O último contém versões antigas das rotinas de salvamento.
+6. Rever IDs repetidos dos botões btnSeC, referências a bibliotecas sem uso e estilos antigos. Não removidos em lote.
+
+MELHORIAS SUGERIDAS POR PRIORIDADE
+1. Definir uma regra por tabela para imposto, arredondamento e pagamento que alimente tela e documentos.
+2. Criar modelos de serviços recorrentes com materiais e mão de obra sugeridos que o atendente possa revisar antes de aplicar.
+3. Adicionar uma visão de itens selecionados para conferir medidas, quantidades e preços sem percorrer as abas.
+4. Mostrar o total à vista durante a digitação e destacar campos incompletos, preços zerados e códigos repetidos.
+5. Criar rascunhos recuperáveis com identificação exclusiva e histórico de versões. Permitir duplicar um orçamento sem substituir o anterior.
+6. Adicionar atalhos de teclado para alternar categorias e avançar pelas medidas. Facilitar o uso de vírgula decimal.
+7. Vincular o orçamento a uma versão da tabela de preços para decidir, ao reabrir, se mantém valores antigos ou aplica os atuais.
